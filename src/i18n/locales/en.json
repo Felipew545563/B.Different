@@ -1,0 +1,175 @@
+{
+  "tabs": {
+    "home": "Home",
+    "explore": "Explore",
+    "favorites": "Favorites",
+    "create": "Create",
+    "profile": "Profile"
+  },
+  "home": {
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "quoteOfDay": "Quote of the day",
+    "anotherQuote": "Another quote",
+    "categoriesTitle": "Categories",
+    "forYouTitle": "For you"
+  },
+  "explore": {
+    "title": "Explore",
+    "searchPlaceholder": "Search quotes…",
+    "recent": "Recent",
+    "popular": "Popular",
+    "noResults": "No results for “{{query}}”",
+    "advancedLocked": "Advanced search is Premium",
+    "advanced": "Advanced search",
+    "filterAuthor": "Author",
+    "filterCategory": "Category",
+    "filterLanguage": "Language",
+    "allCategories": "All"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "emptyTitle": "No saved quotes yet",
+    "emptyDescription": "Tap the heart on a quote to save it here.",
+    "emptyAction": "Explore quotes",
+    "removed": "Removed from favorites"
+  },
+  "create": {
+    "title": "Create image",
+    "export": "Save to gallery",
+    "share": "Share",
+    "shared": "Image shared.",
+    "saved": "Image saved to your gallery.",
+    "background": "Background",
+    "font": "Font",
+    "textColor": "Text color",
+    "showAuthor": "Show author",
+    "premiumPhotos": "Photo backgrounds are Premium",
+    "noPhotos": "No photo backgrounds available yet.",
+    "watermarkHint": "Remove the watermark with Premium.",
+    "exportUnavailable": "Image export requires the installed app (development build).",
+    "permissionDenied": "No permission to save to the gallery. Enable it in system Settings.",
+    "exportError": "Could not export the image. Please try again."
+  },
+  "profile": {
+    "title": "Profile",
+    "guest": "Guest",
+    "login": "Sign in / Create account",
+    "logout": "Sign out",
+    "signedInAs": "Signed in",
+    "remindersManage": "Manage reminders",
+    "books": "Recommended books",
+    "analytics": "Share usage analytics",
+    "on": "On",
+    "off": "Off",
+    "summary": "Summary",
+    "streakDays_one": "{{count}} day",
+    "streakDays_other": "{{count}} days",
+    "bestStreak": "Best streak",
+    "favoritesCount": "Favorites",
+    "addReminder": "Add reminder",
+    "reminderLimit": "The free plan allows {{max}} reminders/day.",
+    "noReminders": "No reminders yet.",
+    "premiumActive": "Premium active",
+    "goPremium": "Go Premium",
+    "restore": "Restore purchases",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "language": "Language",
+    "theme": "Theme",
+    "manageSubscription": "Manage subscription",
+    "terms": "Terms of use",
+    "privacy": "Privacy policy",
+    "deleteAccount": "Delete account",
+    "version": "Version"
+  },
+  "paywall": {
+    "title": "Unlock everything",
+    "subtitle": "More motivation, no limits or ads.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "lifetime": "Lifetime",
+    "mostPopular": "Most popular",
+    "perMonth": "/mo",
+    "perYear": "/yr",
+    "oneTime": "one-time",
+    "cta": "Continue",
+    "restore": "Restore purchases",
+    "autoRenew": "Auto-renews. Cancel anytime.",
+    "close": "Close"
+  },
+  "quote": {
+    "save": "Save",
+    "saved": "Saved",
+    "share": "Share",
+    "copy": "Copy",
+    "copied": "Quote copied",
+    "createImage": "Create image",
+    "related": "Related",
+    "unknownAuthor": "Unknown author"
+  },
+  "onboarding": {
+    "welcomeTitle": "Motivation that stays with you",
+    "welcomeBody": "Daily quotes, reminders at your pace, and a collection of your own.",
+    "start": "Get started",
+    "skip": "Skip",
+    "next": "Continue",
+    "goalsTitle": "What are you after?",
+    "goalsBody": "Pick the themes you care about most.",
+    "goalsMin": "Choose at least one.",
+    "personalizeTitle": "Personalize",
+    "name": "Your name (optional)",
+    "language": "Language",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "notificationsTitle": "Daily reminders",
+    "notificationsBody": "How many messages do you want per day?",
+    "enable": "Enable reminders",
+    "later": "Not now",
+    "permissionDenied": "Notifications not allowed. You can enable them in system Settings.",
+    "firstQuoteTitle": "Your first quote",
+    "firstQuoteBody": "Tap the heart to save it. Explore the app to find more.",
+    "finish": "Enter the app"
+  },
+  "common": {
+    "retry": "Try again",
+    "error": "Something went wrong",
+    "loading": "Loading…",
+    "cancel": "Cancel",
+    "offline": "No internet connection"
+  },
+  "premium": {
+    "lockedTitle": "Premium feature",
+    "lockedDescription": "Unlock with Premium to use this."
+  },
+  "campaigns": {
+    "newYear": {
+      "title": "New year, new habits",
+      "body": "Start the year focused. Discipline quotes for the first days."
+    },
+    "backToWork": {
+      "title": "Back with energy",
+      "body": "Back to the routine? Reignite your drive with success quotes."
+    },
+    "yearEnd": {
+      "title": "Finish the year strong",
+      "body": "Reflect and grow. Growth quotes to close with meaning."
+    }
+  },
+  "books": {
+    "title": "Recommended books",
+    "subtitle": "Reads to deepen your motivation.",
+    "view": "View book",
+    "affiliateNotice": "Some links are affiliate links; we may earn a commission at no extra cost to you.",
+    "notes": {
+      "habits": "How tiny habits create big results.",
+      "power": "The science behind habits and how to change them.",
+      "mindset": "Fixed vs. growth mindset.",
+      "essentialism": "Do less, but better, on what matters.",
+      "why": "Start with purpose to inspire action."
+    }
+  }
+}

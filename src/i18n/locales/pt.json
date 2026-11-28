@@ -1,0 +1,175 @@
+{
+  "tabs": {
+    "home": "Início",
+    "explore": "Explorar",
+    "favorites": "Favoritos",
+    "create": "Criar",
+    "profile": "Perfil"
+  },
+  "home": {
+    "greetingMorning": "Bom dia",
+    "greetingAfternoon": "Boa tarde",
+    "greetingEvening": "Boa noite",
+    "quoteOfDay": "Frase do dia",
+    "anotherQuote": "Outra frase",
+    "categoriesTitle": "Categorias",
+    "forYouTitle": "Para ti"
+  },
+  "explore": {
+    "title": "Explorar",
+    "searchPlaceholder": "Pesquisar frases…",
+    "recent": "Recentes",
+    "popular": "Populares",
+    "noResults": "Sem resultados para “{{query}}”",
+    "advancedLocked": "Pesquisa avançada é Premium",
+    "advanced": "Pesquisa avançada",
+    "filterAuthor": "Autor",
+    "filterCategory": "Categoria",
+    "filterLanguage": "Idioma",
+    "allCategories": "Todas"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "emptyTitle": "Ainda não guardaste frases",
+    "emptyDescription": "Toca no coração numa frase para a guardares aqui.",
+    "emptyAction": "Explorar frases",
+    "removed": "Frase removida dos favoritos"
+  },
+  "create": {
+    "title": "Criar imagem",
+    "export": "Guardar na galeria",
+    "share": "Partilhar",
+    "shared": "Imagem partilhada.",
+    "saved": "Imagem guardada na galeria.",
+    "background": "Fundo",
+    "font": "Tipo de letra",
+    "textColor": "Cor do texto",
+    "showAuthor": "Mostrar autor",
+    "premiumPhotos": "Fotos de fundo são Premium",
+    "noPhotos": "Ainda não há fotos de fundo disponíveis.",
+    "watermarkHint": "Remove a marca d'água com o Premium.",
+    "exportUnavailable": "A exportação de imagem exige a app instalada (development build).",
+    "permissionDenied": "Sem permissão para guardar na galeria. Ativa nas Definições do sistema.",
+    "exportError": "Não foi possível exportar a imagem. Tenta de novo."
+  },
+  "profile": {
+    "title": "Perfil",
+    "guest": "Visitante",
+    "login": "Entrar / Criar conta",
+    "logout": "Terminar sessão",
+    "signedInAs": "Sessão iniciada",
+    "remindersManage": "Gerir lembretes",
+    "books": "Livros recomendados",
+    "analytics": "Partilhar estatísticas de uso",
+    "on": "Ativo",
+    "off": "Desativado",
+    "summary": "Resumo",
+    "streakDays_one": "{{count}} dia",
+    "streakDays_other": "{{count}} dias",
+    "bestStreak": "Melhor sequência",
+    "favoritesCount": "Favoritos",
+    "addReminder": "Adicionar lembrete",
+    "reminderLimit": "O plano gratuito permite {{max}} lembretes/dia.",
+    "noReminders": "Ainda não tens lembretes.",
+    "premiumActive": "Premium ativo",
+    "goPremium": "Tornar-se Premium",
+    "restore": "Restaurar compras",
+    "settings": "Definições",
+    "notifications": "Notificações",
+    "language": "Idioma",
+    "theme": "Tema",
+    "manageSubscription": "Gerir subscrição",
+    "terms": "Termos de utilização",
+    "privacy": "Política de privacidade",
+    "deleteAccount": "Eliminar conta",
+    "version": "Versão"
+  },
+  "paywall": {
+    "title": "Desbloqueia tudo",
+    "subtitle": "Mais motivação, sem limites nem anúncios.",
+    "monthly": "Mensal",
+    "yearly": "Anual",
+    "lifetime": "Vitalício",
+    "mostPopular": "Mais popular",
+    "perMonth": "/mês",
+    "perYear": "/ano",
+    "oneTime": "pagamento único",
+    "cta": "Continuar",
+    "restore": "Restaurar compras",
+    "autoRenew": "Renovação automática. Cancela quando quiseres.",
+    "close": "Fechar"
+  },
+  "quote": {
+    "save": "Guardar",
+    "saved": "Guardado",
+    "share": "Partilhar",
+    "copy": "Copiar",
+    "copied": "Frase copiada",
+    "createImage": "Criar imagem",
+    "related": "Relacionadas",
+    "unknownAuthor": "Autor desconhecido"
+  },
+  "onboarding": {
+    "welcomeTitle": "Motivação que te acompanha",
+    "welcomeBody": "Frases diárias, lembretes ao teu ritmo e uma coleção só tua.",
+    "start": "Começar",
+    "skip": "Saltar",
+    "next": "Continuar",
+    "goalsTitle": "O que procuras?",
+    "goalsBody": "Escolhe os temas que mais te interessam.",
+    "goalsMin": "Escolhe pelo menos um.",
+    "personalizeTitle": "Personaliza",
+    "name": "O teu nome (opcional)",
+    "language": "Idioma",
+    "theme": "Tema",
+    "themeSystem": "Sistema",
+    "themeLight": "Claro",
+    "themeDark": "Escuro",
+    "notificationsTitle": "Lembretes diários",
+    "notificationsBody": "Quantas mensagens queres receber por dia?",
+    "enable": "Ativar lembretes",
+    "later": "Agora não",
+    "permissionDenied": "Sem permissão para notificações. Podes ativar nas Definições do sistema.",
+    "firstQuoteTitle": "A tua primeira frase",
+    "firstQuoteBody": "Toca no coração para guardar. Desliza pela app para descobrir mais.",
+    "finish": "Entrar na app"
+  },
+  "common": {
+    "retry": "Tentar de novo",
+    "error": "Algo correu mal",
+    "loading": "A carregar…",
+    "cancel": "Cancelar",
+    "offline": "Sem ligação à internet"
+  },
+  "premium": {
+    "lockedTitle": "Funcionalidade Premium",
+    "lockedDescription": "Desbloqueia com o Premium para usar isto."
+  },
+  "campaigns": {
+    "newYear": {
+      "title": "Novo ano, novos hábitos",
+      "body": "Começa o ano com foco. Frases de disciplina para os primeiros dias."
+    },
+    "backToWork": {
+      "title": "Recomeço com energia",
+      "body": "De volta à rotina? Reacende a tua ambição com frases de sucesso."
+    },
+    "yearEnd": {
+      "title": "Fecha o ano em grande",
+      "body": "Reflete e cresce. Frases de desenvolvimento para terminar com sentido."
+    }
+  },
+  "books": {
+    "title": "Livros recomendados",
+    "subtitle": "Leituras para aprofundar a tua motivação.",
+    "view": "Ver livro",
+    "affiliateNotice": "Alguns links são de afiliado; podemos receber uma comissão, sem custo extra para ti.",
+    "notes": {
+      "habits": "Como pequenos hábitos geram grandes resultados.",
+      "power": "A ciência por detrás dos hábitos e como mudá-los.",
+      "mindset": "Mentalidade fixa vs. de crescimento.",
+      "essentialism": "Fazer menos, mas melhor, no que importa.",
+      "why": "Começa pelo propósito para inspirar ação."
+    }
+  }
+}

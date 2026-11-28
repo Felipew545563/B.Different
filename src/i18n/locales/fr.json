@@ -1,0 +1,175 @@
+{
+  "tabs": {
+    "home": "Accueil",
+    "explore": "Explorer",
+    "favorites": "Favoris",
+    "create": "Créer",
+    "profile": "Profil"
+  },
+  "home": {
+    "greetingMorning": "Bonjour",
+    "greetingAfternoon": "Bon après-midi",
+    "greetingEvening": "Bonsoir",
+    "quoteOfDay": "Citation du jour",
+    "anotherQuote": "Autre citation",
+    "categoriesTitle": "Catégories",
+    "forYouTitle": "Pour toi"
+  },
+  "explore": {
+    "title": "Explorer",
+    "searchPlaceholder": "Rechercher des citations…",
+    "recent": "Récentes",
+    "popular": "Populaires",
+    "noResults": "Aucun résultat pour « {{query}} »",
+    "advancedLocked": "La recherche avancée est Premium",
+    "advanced": "Recherche avancée",
+    "filterAuthor": "Auteur",
+    "filterCategory": "Catégorie",
+    "filterLanguage": "Langue",
+    "allCategories": "Toutes"
+  },
+  "favorites": {
+    "title": "Favoris",
+    "emptyTitle": "Aucune citation enregistrée",
+    "emptyDescription": "Touche le cœur sur une citation pour l'enregistrer ici.",
+    "emptyAction": "Explorer les citations",
+    "removed": "Citation retirée des favoris"
+  },
+  "create": {
+    "title": "Créer une image",
+    "export": "Enregistrer dans la galerie",
+    "share": "Partager",
+    "shared": "Image partagée.",
+    "saved": "Image enregistrée dans la galerie.",
+    "background": "Fond",
+    "font": "Police",
+    "textColor": "Couleur du texte",
+    "showAuthor": "Afficher l'auteur",
+    "premiumPhotos": "Les fonds photo sont Premium",
+    "noPhotos": "Aucun fond photo disponible pour l'instant.",
+    "watermarkHint": "Retire le filigrane avec Premium.",
+    "exportUnavailable": "L'export d'image nécessite l'app installée (development build).",
+    "permissionDenied": "Pas d'autorisation pour enregistrer dans la galerie. Active-la dans les Réglages.",
+    "exportError": "Impossible d'exporter l'image. Réessaie."
+  },
+  "profile": {
+    "title": "Profil",
+    "guest": "Invité",
+    "login": "Se connecter / Créer un compte",
+    "logout": "Se déconnecter",
+    "signedInAs": "Connecté",
+    "remindersManage": "Gérer les rappels",
+    "books": "Livres recommandés",
+    "analytics": "Partager les statistiques d'usage",
+    "on": "Activé",
+    "off": "Désactivé",
+    "summary": "Résumé",
+    "streakDays_one": "{{count}} jour",
+    "streakDays_other": "{{count}} jours",
+    "bestStreak": "Meilleure série",
+    "favoritesCount": "Favoris",
+    "addReminder": "Ajouter un rappel",
+    "reminderLimit": "Le plan gratuit permet {{max}} rappels/jour.",
+    "noReminders": "Aucun rappel pour l'instant.",
+    "premiumActive": "Premium actif",
+    "goPremium": "Passer à Premium",
+    "restore": "Restaurer les achats",
+    "settings": "Réglages",
+    "notifications": "Notifications",
+    "language": "Langue",
+    "theme": "Thème",
+    "manageSubscription": "Gérer l'abonnement",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité",
+    "deleteAccount": "Supprimer le compte",
+    "version": "Version"
+  },
+  "paywall": {
+    "title": "Tout débloquer",
+    "subtitle": "Plus de motivation, sans limites ni publicités.",
+    "monthly": "Mensuel",
+    "yearly": "Annuel",
+    "lifetime": "À vie",
+    "mostPopular": "Le plus populaire",
+    "perMonth": "/mois",
+    "perYear": "/an",
+    "oneTime": "paiement unique",
+    "cta": "Continuer",
+    "restore": "Restaurer les achats",
+    "autoRenew": "Renouvellement automatique. Annule quand tu veux.",
+    "close": "Fermer"
+  },
+  "quote": {
+    "save": "Enregistrer",
+    "saved": "Enregistré",
+    "share": "Partager",
+    "copy": "Copier",
+    "copied": "Citation copiée",
+    "createImage": "Créer une image",
+    "related": "Associées",
+    "unknownAuthor": "Auteur inconnu"
+  },
+  "onboarding": {
+    "welcomeTitle": "La motivation qui t'accompagne",
+    "welcomeBody": "Des citations quotidiennes, des rappels à ton rythme et une collection à toi.",
+    "start": "Commencer",
+    "skip": "Passer",
+    "next": "Continuer",
+    "goalsTitle": "Que recherches-tu ?",
+    "goalsBody": "Choisis les thèmes qui t'intéressent le plus.",
+    "goalsMin": "Choisis au moins un.",
+    "personalizeTitle": "Personnalise",
+    "name": "Ton nom (facultatif)",
+    "language": "Langue",
+    "theme": "Thème",
+    "themeSystem": "Système",
+    "themeLight": "Clair",
+    "themeDark": "Sombre",
+    "notificationsTitle": "Rappels quotidiens",
+    "notificationsBody": "Combien de messages veux-tu recevoir par jour ?",
+    "enable": "Activer les rappels",
+    "later": "Pas maintenant",
+    "permissionDenied": "Pas d'autorisation pour les notifications. Active-les dans les Réglages.",
+    "firstQuoteTitle": "Ta première citation",
+    "firstQuoteBody": "Touche le cœur pour enregistrer. Parcours l'app pour en découvrir plus.",
+    "finish": "Entrer dans l'app"
+  },
+  "common": {
+    "retry": "Réessayer",
+    "error": "Une erreur est survenue",
+    "loading": "Chargement…",
+    "cancel": "Annuler",
+    "offline": "Pas de connexion internet"
+  },
+  "premium": {
+    "lockedTitle": "Fonctionnalité Premium",
+    "lockedDescription": "Débloque avec Premium pour utiliser ceci."
+  },
+  "campaigns": {
+    "newYear": {
+      "title": "Nouvelle année, nouvelles habitudes",
+      "body": "Commence l'année avec clarté. Des citations de discipline pour les premiers jours."
+    },
+    "backToWork": {
+      "title": "Reprise pleine d'énergie",
+      "body": "De retour dans la routine ? Ravive ton ambition avec des citations de réussite."
+    },
+    "yearEnd": {
+      "title": "Termine l'année en beauté",
+      "body": "Réfléchis et grandis. Des citations de développement pour finir avec sens."
+    }
+  },
+  "books": {
+    "title": "Livres recommandés",
+    "subtitle": "Des lectures pour approfondir ta motivation.",
+    "view": "Voir le livre",
+    "affiliateNotice": "Certains liens sont affiliés ; nous pouvons toucher une commission, sans coût supplémentaire pour toi.",
+    "notes": {
+      "habits": "Comment de petites habitudes créent de grands résultats.",
+      "power": "La science derrière les habitudes et comment les changer.",
+      "mindset": "État d'esprit fixe vs. de croissance.",
+      "essentialism": "Faire moins, mais mieux, sur l'essentiel.",
+      "why": "Commence par le pourquoi pour inspirer l'action."
+    }
+  }
+}
